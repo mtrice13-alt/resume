@@ -3,53 +3,130 @@
     <head>
 
         <meta charset="UTF-8">
-        <meta name"viewpoint" content="width=device-width, initial-scale=1.0">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Caroline Trice Resume</title>
+        <title>Caroline Trice | Online Resume</title>
+   
+        <!--Google Fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+        <!--Bootstrap CSS-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <!--Custom CSS-->
         <link rel="stylesheet" href="stylesheet.css">
-
-        <style>
-            h1{ 
-                font-size: 36px;
-                color:#33485e;
-            }
-        </style>
     </head>
-
+     
     <body>
-        <!--I built this myself!-->
-        <h1>Caroline Trice</h1>
-        <strong>Journalism Student</strong>
-        <p>
-            <img src=""
-            alt=
-            width="300">
-        </p>
-        <ul>
-            <li>Email: <a href="mailto:mtrice13@terpmail.umd.edu">mtrice13@terpmail.umd.edu</a></li>
-            <li><a href=""   </li>
-        </ul>
-        <p>
-            I am an aspiring environmental journalist at the University of Maryland. I am interested in writing and photography. I have experience in writing and photography as well.
-        </p>
-        <h2>Experience</h2>
-        <h3>Cashier and plant caretaker</h3>
-        <h4>Robins Nest</h4>
-        <h5>2021-2022</h5>
+        <!--Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-dark custom-nav">
+            <div class="container">
+                <a class="navbar-brand" href="#top">Caroline Trice</a>
 
-        <p>
-           Duties included running the cash register, customer service, plant care, inventory upkeep. I had two other jobs as well, including a Camp Counselor at Camp Wright from June 2024-August 2025, and I now work at a Windswept Boutique.
-        </p>
-        <h2>Education</h2>
-        <ul>
-            <li>Bachelor of Arts in Journalism at University of Maryland, expected Spring 2028</li>
-        </ul>
-        <h2>Skills</h2>
-        <ul>
+                <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                   <li class="nav-item">
+                       <a class="nav-link"  href="#education">Education</a>
+                     </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                </ul>
+
+            </div>
+            </div>
+            </nav>
+            <!--Page Topper-->
+            <header id="top" class="hero-section">
+                <div class="container">
+                    <p class="hero-label">My Professional Resume</p>
+                    <h1 class="animated-name">Caroline Trice</h1>
+                    <h2>Environmental Journalist</h2>
+                    <p>
+                        I am a motivated professional passionate about telling peoples' stories, the environment, and developing meaningful experiences.
+                    </p>
+                    <a href="#experience" class="hero-button">View Experience</a>
+
+                </div>
+            </header>
+            <!--Education-->
+            <section id="education" class="resume-section">
+            <div class="container">
+            <h2>Education</h2>
+            <h3>University of Maryland, College Park</h3>
+            <p>Bachelor of Arts|Spring 2028</p>
+        </div>
+    </section>
+
+    <!--Experience, I built this myself-->
+    <section id="experience" class="resume-section alternate">
+        <div class="container">
+            <h2>Experience</h2>
+            <h3>Customer Service</h3>
+            <p>Robins Nest|2021-2022</p>
+            <ul>
+                <li>My duties included customer service, inventory upkeep (like watering plants and making sure everything was stocked), and cleaning.</li>
+                <li>I learned self-sufficiency, how to take care of money, customer service, and the care of all sorts of plants.</li>
+                <li>I also worked as a camp counselor and now as a cashier and customer service for Windswept Boutiques</li>
+            </ul>
+        </div>
+    </section>
+
+                <!--Skills-->
+                <section id="skills" class="resume-section">
+                    <div class="container">
+                        <h2>Skills</h2>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <h3>Technical Skills</h3>
+                                <ul>
+                                    <li>HTML</li>
+                                    <li>CSS</li>
+                                    <li>Videography & Photography</li>
+                                    <li>Bootstrap</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <h3>Professional Skills</h3>
+                                <ul>
+                                    <li>Communication</li>
+                                    <li>Teamwork</li>
+                                    <li>Adaptability</li>
+                                    <li>Resilience</li>
+                                    <li>Problem Solving</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!--Footer-->
+                <footer class="site-footer">
+                    <div class="container">
+                    <p>2026 Caroline Trice| Online Professional Resume</p>
+                </div>
+                </footer>
+
+                <!--Bootstrap JavaScript-->
+                <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+            </body>
+            </html>
+                
+
+                
+
         
-            <li>Visual storytelling: Working with professional cameras and proficient in telling a story using a picture or video</li>
-        <li>Public speaking: I have taken a variety of communication classes at the University of Maryland</li>
-        <li>Hospitality: I have had many jobs in hospitality and customer service.</li>
-        </ul>
-    </body>
-</html>
+        
+    
+        
+            

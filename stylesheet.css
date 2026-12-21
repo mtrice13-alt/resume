@@ -1,57 +1,124 @@
 
-#container {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding-bottom: 50px;
 
-    #name {
-        font-size: 36px;
-        color: #33485e;
-        border-bottom: 1px solid #33485e;
-        width: 60%;
-        min-width: 300px;
-        margin: 0 auto;
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f7f8fa;
+    color: #263442;
+    line-height: 1.7;
+    margin: 0;
+}
+
+h1,
+h2,
+h3,
+.navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.custom-nav {
+    background-color: #172638;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+.nav-link {
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #A9C8C7;
+}
+
+.animated-name {
+    animation: fadeUp 1s ease-out;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
     }
-
-    .jobtitle {
-        /* Keep existing styling here */
-    }
-
-    .organization {
-        font-size: 1.25em;
-    }
-
-    .date {
-        margin: 2px 0 0 0;
-    }
-
-    .description {
-        margin: 10px 0;
-    }
-
-    .menu {
-        margin: 0;
-        padding: 0;
-        text-align: center;
-    }
-
-    .menu li {
-        display: inline;
-    }
-
-    #degrees {
-        margin: 5px 0 0 0;
-    }
-
-    #skills {
-        margin: 5px 0 0 0;
-    }
-
-    .top {
-        width: 60%;
-        min-width: 300px;
-        margin: 0 auto;
-        margin-bottom: 30px;
+    to{
+        opacity: 1;
+        transform: translateY(0);
     }
 }
+
+.hero-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: 1px solid #A9C8C7;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-button:hover{
+    background-color: #A9C8C7;
+    color: #172638;
+}
+
+.hero-section {
+    background-color: #172638;
+    color: white;
+    padding: 110px 0;
+}
+
+.hero-label {
+    color: #A9C8C7;
+    letter-spacing: 3px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.hero-section h1 {
+    font-size: clamp(3rem, 8vw, 5.5rem);
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.hero-section h2 {
+    color: #A9C8C7;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+
+}
+
+.resume-section h2 {
+    font-weight: 700;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #A9C8C7;
+    padding-bottom: 12px;
+    display: inline-block;
+}
+
+.resume-section h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.alternate {
+    background-color: #EDF1F4;
+}
+
+.site-footer {
+    background-color: #172638;
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+    font-size: 0.9rem;
+
+}
+
+
